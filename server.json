@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.veycall/veycall",
+  "title": "VeyCall",
+  "description": "Set up and run your VeyCall AI agents: hours, knowledge, publishing, leads and conversations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://veycall.com/docs/ai-assistants",
+  "repository": {
+    "url": "https://github.com/veycallai/veycall-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.veycall.com",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your VeyCall API key (dashboard: Integrations > AI assistants)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
